@@ -1,0 +1,87 @@
+h1,
+h2,
+h3,
+h4,
+p,
+li {
+  font-family: sans-serif;
+  color: #444;
+}
+h1,
+h2,
+h3,
+h4 {
+  color: #af7fc5;
+
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 26px;
+  color: rgb(93, 93, 182);
+
+  text-transform: uppercase;
+  font-style: italic;
+  background-color: rgba(177, 124, 202, 0.7);
+  text-align: center;
+}
+h2 {
+  font-size: 40px;
+}
+h3 {
+  font-size: 30px;
+}
+h4 {
+  font-size: 20px;
+
+  text-transform: uppercase;
+  text-align: center;
+}
+p {
+  font-size: 22px;
+
+  line-height: 1.5;
+}
+li {
+  font-size: 20px;
+}
+
+body {
+  background-color: #f7f7f7;
+}
+#copyright {
+  font-size: 16px;
+}
+#author {
+  font-style: italic;
+  font-size: 18px;
+}
+.related-author {
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.related-post {
+  list-style: none;
+}
+aside {
+  border-top: 5px solid #af7fc5;
+  border-bottom: 5px solid #af7fc5;
+  background-color: rgb(248, 236, 248);
+}
+a:link,
+a:visited {
+  color: #414ba7a9;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  color: red;
+  font-weight: bold;
+  text-decoration: underline red;
+  cursor: pointer;
+}
+a:active {
+  background-color: #bd8888;
+  font-size: large;
+}
